@@ -3,17 +3,29 @@
   "sources": {
     "leonxlnx/taste-skill": {
       "skills": {
-        "brandkit": "skills/brandkit",
-        "design-taste-frontend": "skills/taste-skill",
+        "design-taste-frontend": "skills/taste-skill"
+      },
+      "notices": [
+        "LICENSE"
+      ]
+    },
+    "leonxlnx/taste-skill-classics": {
+      "skills": {
         "design-taste-frontend-v1": "skills/taste-skill-v1",
-        "full-output-enforcement": "skills/output-skill",
         "gpt-taste": "skills/gpt-tasteskill",
         "high-end-visual-design": "skills/soft-skill",
-        "image-to-code": "skills/image-to-code-skill",
+        "minimalist-ui": "skills/minimalist-skill"
+      },
+      "notices": [
+        "LICENSE"
+      ]
+    },
+    "leonxlnx/imagegen-skills": {
+      "skills": {
+        "brandkit": "skills/brandkit",
+        "image-to-code": "skills/image-to-code",
         "imagegen-frontend-mobile": "skills/imagegen-frontend-mobile",
-        "imagegen-frontend-web": "skills/imagegen-frontend-web",
-        "minimalist-ui": "skills/minimalist-skill",
-        "redesign-existing-projects": "skills/redesign-skill"
+        "imagegen-frontend-web": "skills/imagegen-frontend-web"
       },
       "notices": [
         "LICENSE"
